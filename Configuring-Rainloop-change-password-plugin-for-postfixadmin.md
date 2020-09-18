@@ -1,4 +1,5 @@
-This is configured on the Plugins tab of the Rainloop admin interface (at https://webmail.domain.tld/?admin):
+This plugin allows email users changing their own passwords.
+It is configured on the Plugins tab of the Rainloop admin interface (at https://webmail.domain.tld/?admin):
 
 ![](https://imgur.com/R1Bev2Q.png)
 
