@@ -10,12 +10,12 @@ For example change:
 
 to:
 
-`image: mailserver2/mailserver:${MAILSERVER_DOCKER_TAG}`
+`image: ghcr.io/mailserver2/mailserver:${MAILSERVER_DOCKER_TAG}`
 
 Add new .env variables for the docker tags of postfixadmin and rainloop.
 
-* `image: mailserver2/postfixadmin:${POSTFIXADMIN_DOCKER_TAG}`
-* `image: mailserver2/rainloop:${RAINLOOP_DOCKER_TAG}`
+* `image: ghcr.io/mailserver2/postfixadmin:${POSTFIXADMIN_DOCKER_TAG}`
+* `image: ghcr.io/mailserver2/rainloop:${RAINLOOP_DOCKER_TAG}`
 
 Here is an updated [docker-compose.sample.yml](https://github.com/mailserver2/mailserver/blob/master/docker-compose.sample.yml).
 
